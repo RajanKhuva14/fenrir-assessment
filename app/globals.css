@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
 /* @import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"); */
 
 @theme {
@@ -13,6 +14,7 @@
   --color-teal-500: #0CC8A8;
   --color-teal-600: #0AA088;
   --color-teal-700: #087868;
+  
   --color-teal-800: #065048;
   --color-teal-900: #042828;
 
